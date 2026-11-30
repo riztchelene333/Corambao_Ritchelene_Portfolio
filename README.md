@@ -1,47 +1,26 @@
-# RITCH — Creative Developer Portfolio
+# RITCH – Personal Portfolio Website
+Author: Ritchelene J. Corambao
 
-A JSON-driven personal portfolio built with HTML5, CSS3, and vanilla JavaScript.
+## Description
+RITCH is my personal portfolio showcasing my creativity, Front-End Development skills, projects, and interactive web design capabilities.
 
-## Folder structure
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- JSON
 
-- `index.html` — semantic page structure and content placeholders
-- `data/portfolio.json` — portfolio content (the supplied JSON, unchanged)
-- `css/style.css` — layout, visual design, and responsive styles
-- `js/script.js` — fetch, dynamic rendering, error handling, and interactions
-- `images/` — add your project preview images here
+## Features
+- Responsive website layout
+- Personal introduction and profile
+- Skills and project showcase
+- Dynamic content using JSON
+- Interactive navigation
+- Dark and light themes
+- Project filtering
 
-## Run locally
+## Repository Link
+https://github.com/riztchelene333/Corambao_Ritchelene_Portfolio
 
-Because the website uses `fetch()`, do not open `index.html` directly with `file://`.
-
-1. Open this folder in Visual Studio Code.
-2. Run it with the Live Server extension.
-3. Open the local URL provided by Live Server.
-
-## Images to add
-
-Place your profile image at the project root as `image.jpg`, matching the JSON path.
-Add these project images in the `images` folder:
-- `portfolio.jpg`
-- `pos.jpg`
-- `risawa.jpg`
-
-If an image is not present yet, the page displays a styled fallback instead of a broken image icon.
-
-## JavaScript features
-
-1. Responsive mobile navigation
-2. Dark/light theme toggle
-3. Project category filter
-4. Back-to-top button
-5. Active navigation section indicator
-
-## GitHub Pages
-
-Keep `index.html`, `data`, `css`, `js`, and `images` in the repository root. The JSON and image paths are relative so the project can run under a GitHub Pages repository subpath.
-
-## Credits
-
-- Design direction inspired by the reference image supplied by the portfolio owner.
-- Typography: DM Sans and Oswald, loaded from Google Fonts.
-- Built using HTML5, CSS3, and vanilla JavaScript.
+## Live Website
+https://riztchelene333.github.io/Corambao_Ritchelene_Portfolio/
