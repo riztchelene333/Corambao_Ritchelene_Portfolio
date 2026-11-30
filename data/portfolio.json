@@ -1,0 +1,183 @@
+{
+  "site": {
+    "title": "Ritchelene | Creative Developer",
+    "brand": "RITCH",
+    "navigation": [
+      {
+        "label": "Home",
+        "link": "#Home"
+      },
+      {
+        "label": "About",
+        "link": "#About"
+      },
+      {
+        "label": "Skills",
+        "link": "#Skills"
+      },
+      {
+        "label": "Projects",
+        "link": "#Projects"
+      },
+      {
+        "label": "Education",
+        "link": "#Education"
+      },
+      {
+        "label": "Contact",
+        "link": "#Contact"
+      }
+    ]
+  },
+"home": {
+"name": "Ritchelene J. Corambao",
+  "image": "images\\profile-image.jpg",
+  "imageAlt": "Portrait of Ritchelene J. Corambao",
+  "imageCaption": "Turning imagination into interactive experiences.",
+  "title": "Front-End Developer",
+  "tagline":"Turning ideas into reality.",
+    "button": "Explore My Work"
+},
+  "about": {
+    "introduction":"Hi, I'm Ritchelene, a passionate front-end developer with a flair for creativity. I specialize in transforming ideas into interactive digital experiences through web development and design.",
+    "interests": [
+      "Web Development",
+      "UI/UX Design",
+      "Graphic Design",
+      "Creative Writing"
+    ],
+    "goalsHeading": "What I Aim For",
+    "goals": [
+      "Turn creative ideas into meaningful digital experiences.",
+      "Build websites that inspire and connect.",
+      "Transform imagination into functional designs."
+    ]
+  },
+  "skills": {
+    "skills-heading": "WHAT I BRING",
+    "heading": "My Creative Toolkit",
+    "description": "A combination of technical knowledge, creative thinking, and personal strengths.",
+    "categories": [
+      {
+        "number": "01",
+        "name": "Technical Skills",
+        "description": "Building and developing functional websites.",
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Responsive Design"
+        ]
+      },
+      {
+        "number": "02",
+        "name": "Creative Skills",
+        "description": "Turning visual concepts into meaningful designs.",
+        "items": [
+          "Visual Thinking",
+          "Design Interpretation",
+          "Attention to Detail",
+          "Creativity"
+        ]
+      },
+      {
+        "number": "03",
+        "name": "Personal Skills",
+        "description": "Approaching challenges with a growth mindset.",
+        "items": [
+          "Problem-Solving",
+          "Adaptability",
+          "Continuous Learning",
+          "Communication"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "project-heading": "SELECTED WORK",
+    "heading": "Ideas brought to life.",
+    "description": "A collection of projects showcasing my creativity, technical skills, and problem-solving.",
+    "button": "View Project",
+    "items": [
+      {
+        "number": "01",
+        "title": "Personal Portfolio",
+        "category": "WEB DEVELOPMENT",
+        "description": "A personal website showcasing my skills, experiences, and creative projects through a responsive and interactive interface.",
+        "image": "images\\portfolio-work.png",
+        "imageAlt": "Personal portfolio website preview",
+        "technologies": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "link": ""
+      },
+      {
+        "number": "02",
+        "title": "Point of Sale System",
+        "category": "APPLICATION DEVELOPMENT",
+        "description": "A Point of Sale application designed to simplify sales transactions, calculate payments, and generate digital invoices.",
+        "image": "images\\point-of-sale-project.jpg",
+        "imageAlt": "Point of Sale system preview",
+        "technologies": [
+          "Java",
+          "Object-Oriented Programming"
+        ],
+        "link": ""
+      },
+      {
+        "number": "03",
+        "title": "Risawa",
+        "category": "UI/UX DESIGN",
+        "description": "A web-based platform concept helping independent UI/UX designers communicate design concepts through interactive previews, feature descriptions, and comparisons.",
+        "image": "images\\Risawa-project.png",
+        "imageAlt": "Risawa platform concept preview",
+        "technologies": [
+          "UI/UX Design",
+          "Prototyping",
+          "Web Development"
+        ],
+        "link": ""
+      }
+    ]
+  },
+  "education": {
+    "education-heading": "MY ACADEMIC JOURNEY",
+    "heading": "Education",
+    "items": [
+      {
+        "institution": "Caraga State University",
+        "degree": "Bachelor of Science in Information Technology",
+        "status": "Graduated",
+        "year": "2025",
+        "description": "Focused on software development, web technologies, and user experience design."
+      }
+    ]
+  },
+  "contact": {
+    "contact-heading": "LET'S CREATE SOMETHING",
+    "heading": "Have an idea? Let's connect.",
+    "description": "Have a project in mind or want to collaborate? Feel free to reach out.",
+    "emailLabel": "Email Me",
+    "email": "corambaoritchelenej@gmail.com",
+    "socialHeading": "Find Me Online",
+    "socialLinks": [
+      {
+        "platform": "GitHub",
+        "label": "GitHub Profile",
+        "url": "https://github.com/riztchelene333"
+      },
+      {
+        "platform": "Instagram",
+        "label": "Instagram Profile",
+        "url": "https://www.instagram.com/ritc.hrie/"
+      }
+    ]
+  },
+  "footer": {
+    "brand": "RITCH",
+    "copyright": "Ritchelene J. Corambao",
+    "message": "Designed with creativity and built with code."
+  }
+}

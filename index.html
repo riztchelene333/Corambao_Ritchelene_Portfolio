@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ritchelene J. Corambao — Front-End Developer portfolio.">
+  <title>Ritchelene | Creative Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" id="brand" href="#Home">RITCH</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <ul id="nav-list"></ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">◐</button>
+    </header>
+
+    <main id="main-content">
+      <p class="status-message" id="loading-message" role="status">Loading portfolio...</p>
+      <p class="error-message" id="error-message" role="alert" hidden>Sorry, the portfolio could not be loaded. Please check that data/portfolio.json is available and run the site using a local server.</p>
+
+      <section class="hero section" id="Home" aria-labelledby="hero-name">
+        <div class="hero-copy">
+          <p class="eyebrow">CREATIVE MINDS. FUNCTIONAL DESIGNS.</p>
+          <p class="small-intro">Hello, I'm</p>
+          <h1 id="hero-name">Ritchelene J. Corambao</h1>
+          <h2 id="hero-title">Front-End Developer</h2>
+          <p class="hero-tagline" id="hero-tagline">Turning ideas into reality.</p>
+          <a class="primary-button" id="hero-button" href="#Projects">Explore My Work <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="hero-visual">
+          <div class="portrait-frame">
+            <img id="hero-image" src="profile-image.jpg" alt="Portrait of Ritchelene J. Corambao">
+            <div class="portrait-placeholder" id="portrait-placeholder" hidden>YOUR<br>PORTRAIT</div>
+          </div>
+          <figcaption id="hero-caption">Turning imagination into interactive experiences.</figcaption>
+          <span class="hero-mark" aria-hidden="true">✳</span>
+        </figure>
+        <span class="hero-side-note" aria-hidden="true">DESIGN · DEVELOP · CREATE</span>
+      </section>
+
+      <section class="section about-section" id="About" aria-labelledby="about-heading">
+        <div class="section-heading">
+          <p class="eyebrow" id="about-kicker">A LITTLE INTRODUCTION</p>
+          <h2 id="about-heading">Who am I<span class="accent">?</span></h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-intro" id="about-introduction"></p>
+          <div class="goals-panel">
+            <p class="eyebrow">MY DIRECTION</p>
+            <h3 id="goals-heading"></h3>
+            <ul id="goals-list" class="clean-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section interests-section" id="Interests" aria-labelledby="interests-heading">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">WHAT SPARKS MY CURIOSITY</p>
+            <h2 id="interests-heading">My Interests<span class="accent"></span></h2>
+          </div>
+          <p class="section-note">Ideas, creativity, and everything in between.</p>
+        </div>
+        <div class="interest-grid" id="interest-list"></div>
+      </section>
+
+      <section class="section skills-section" id="Skills" aria-labelledby="skills-heading">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow" id="skills-kicker">WHAT I BRING</p>
+            <h2 id="skills-heading">My Creative Toolkit<span class="accent">.</span></h2>
+          </div>
+          <p class="section-note" id="skills-description"></p>
+        </div>
+        <div class="skills-grid" id="skills-list"></div>
+      </section>
+
+      <section class="section projects-section" id="Projects" aria-labelledby="projects-heading">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow" id="projects-kicker">SELECTED WORK</p>
+            <h2 id="projects-heading">Ideas brought to life<span class="accent">.</span></h2>
+          </div>
+          <p class="section-note" id="projects-description"></p>
+        </div>
+        <div class="project-toolbar">
+          <p>PROJECT ARCHIVE <span id="project-count"></span></p>
+          <div class="filter-buttons" id="project-filters" aria-label="Filter projects">
+            <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+          </div>
+        </div>
+        <div class="projects-grid" id="projects-list"></div>
+      </section>
+
+      <section class="section education-section" id="Education" aria-labelledby="education-heading">
+        <div class="section-heading">
+          <p class="eyebrow" id="education-kicker">MY ACADEMIC JOURNEY</p>
+          <h2 id="education-heading">Education<span class="accent">.</span></h2>
+        </div>
+        <div class="education-list" id="education-list"></div>
+      </section>
+
+      <section class="section contact-section" id="Contact" aria-labelledby="contact-heading">
+        <div class="contact-copy">
+          <p class="eyebrow" id="contact-kicker">LET'S CREATE SOMETHING</p>
+          <h2 id="contact-heading">Have an idea?<br>Let's connect<span class="accent">.</span></h2>
+          <p id="contact-description"></p>
+          <a class="primary-button" id="email-link" type = "email" href="mailto: corambaoritchelenej@gmail.com">Email Me <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-social">
+          <p class="eyebrow" id="social-heading">FIND ME ONLINE</p>
+          <ul id="social-list" class="social-list"></ul>
+          <p class="contact-note">Open to learning, creating, and collaborating.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" id="footer-brand" href="#Home">RITCH</a>
+      <p id="footer-message">Designed with creativity and built with code.</p>
+      <p>© <span id="footer-copyright">Ritchelene J. Corambao</span> <span id="current-year"></span></p>
+      <div class="footer-credits">
+        <span>Credits</span>
+        <p>Design inspiration: pinterest images by Riyanne and 
+           reference images provided by the portfolio 
+        </p>
+        <p>Typography: DM Sans and Oswald via Google Fonts.</p>
+        <p>Built with HTML5, CSS3, and vanilla JavaScript.</p>
+      </div>
+    </footer>
+  </div>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
