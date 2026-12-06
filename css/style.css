@@ -655,10 +655,7 @@ body.dark-mode .theme-toggle, body.dark-mode .menu-toggle { background: #243653;
   .projects-grid { grid-template-columns: 1fr; }
   .project-image-wrap { height: 230px; }
   .education-card { grid-template-columns: 1fr; gap: 8px; }
-  .site-footer { 
-    flex-direction: column; 
-    align-items: flex-start; 
-  }
+  .site-footer { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
