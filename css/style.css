@@ -345,43 +345,246 @@ h1, .section-heading h2, .contact-copy h2 {
   box-shadow: var(--shadow); 
 }
 
-.interest-number { color: var(--accent); font: 600 1rem "Oswald", sans-serif; }
-.interest-card h3 { font: 600 clamp(1.05rem, 1.5vw, 1.35rem) "Oswald", sans-serif; text-transform: uppercase; margin: 18px 0 0; }
-.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 38px; }
-.skill-card { border: 1px solid var(--line); padding: 26px; min-height: 250px; }
-.skill-top { display: flex; align-items: center; justify-content: space-between; color: var(--accent); font: 600 1.15rem "Oswald", sans-serif; }
-.skill-card h3 { font: 600 1.55rem "Oswald", sans-serif; text-transform: uppercase; margin: 22px 0 8px; }
-.skill-card p { color: var(--muted); font-size: .88rem; min-height: 44px; }
-.skill-tags, .tech-list { display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 20px 0 0; list-style: none; }
-.skill-tags li, .tech-list li { background: var(--soft-accent); color: var(--accent); padding: 5px 9px; font-size: .68rem; font-weight: 700; }
-.projects-section { background: #f5f6f8; }
-.project-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin: 34px 0 18px; padding-bottom: 13px; border-bottom: 1px solid var(--line); }
-.project-toolbar p { margin: 0; color: var(--navy); font-size: .68rem; font-weight: 700; letter-spacing: .14em; }
-#project-count { color: var(--accent); margin-left: 8px; }
-.filter-buttons { display: flex; flex-wrap: wrap; gap: 7px; }
-.filter-button { cursor: pointer; border: 1px solid var(--line); padding: 6px 11px; background: white; color: var(--navy); font-size: .68rem; }
-.filter-button.active, .filter-button:hover { background: var(--navy); border-color: var(--navy); color: white; }
-.projects-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
-.project-card { min-width: 0; background: white; border: 1px solid var(--line); display: flex; flex-direction: column; }
-.project-image-wrap { height: 205px; background: #dfe4eb; overflow: hidden; position: relative; }
-.project-image-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s; }
-.project-card:hover .project-image-wrap img { transform: scale(1.04); }
-.image-fallback { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; padding: 18px; color: #7b8797; font: 600 1.2rem "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .08em; }
-.project-content { padding: 20px; display: flex; flex-direction: column; flex: 1; }
-.project-number { color: var(--accent); font: 600 .9rem "Oswald", sans-serif; }
-.project-category { color: var(--muted); font-size: .62rem; letter-spacing: .12em; font-weight: 700; margin: 10px 0 8px; }
-.project-content h3 { font: 600 1.5rem "Oswald", sans-serif; text-transform: uppercase; margin: 0 0 10px; }
-.project-content > p:not(.project-category) { color: var(--muted); font-size: .82rem; line-height: 1.65; }
-.project-content .tech-list { margin-top: auto; padding-top: 10px; }
-.project-link { margin-top: 18px; text-decoration: none; color: var(--accent); font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
-.project-link:hover { text-decoration: underline; }
-.education-section { background: white; }
-.education-list { margin-top: 35px; }
-.education-card { display: grid; grid-template-columns: 150px 1fr; gap: 30px; padding: 26px 0; border-top: 1px solid var(--line); }
-.education-year { color: var(--accent); font: 600 1.2rem "Oswald", sans-serif; }
-.education-card h3 { font: 600 1.55rem "Oswald", sans-serif; text-transform: uppercase; margin: 0 0 5px; }
-.education-card .degree { color: var(--muted); margin-bottom: 10px; }
-.education-card p:last-child { margin-bottom: 0; }
+.interest-number { 
+  color: var(--accent); 
+  font: 600 1rem "Oswald", sans-serif; 
+}
+
+.interest-card h3 { 
+  font: 600 clamp(1.05rem, 1.5vw, 1.35rem) "Oswald", sans-serif; 
+  text-transform: uppercase; 
+  margin: 18px 0 0; 
+}
+
+.skills-grid { 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 16px; 
+  margin-top: 38px; 
+}
+
+.skill-card { 
+  border: 1px solid var(--line); 
+  padding: 26px; 
+  min-height: 250px; 
+}
+
+.skill-top { 
+  display: flex; 
+  align-items: center; 
+  justify-content: 
+  space-between; 
+  color: var(--accent); 
+  font: 600 1.15rem "Oswald", sans-serif; 
+}
+
+.skill-card h3 { 
+  font: 600 1.55rem "Oswald", sans-serif; 
+  text-transform: uppercase; 
+  margin: 22px 0 8px; 
+}
+.skill-card p { 
+  color: var(--muted); 
+  font-size: .88rem; 
+  min-height: 44px; 
+}
+
+.skill-tags, .tech-list { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 7px; 
+  padding: 0; 
+  margin: 20px 0 0; 
+  list-style: none; 
+}
+
+.skill-tags li, .tech-list li { 
+  background: var(--soft-accent); 
+  color: var(--accent); 
+  padding: 5px 9px; 
+  ont-size: .68rem; 
+  font-weight: 700; 
+}
+
+.projects-section { 
+  background: #f5f6f8; 
+}
+
+.project-toolbar { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  gap: 18px; 
+  margin: 34px 0 18px; 
+  padding-bottom: 13px; 
+  border-bottom: 1px solid var(--line); 
+}
+
+.project-toolbar p { 
+  margin: 0; color: var(--navy); 
+  font-size: .68rem; 
+  font-weight: 700; 
+  letter-spacing: .14em;
+}
+
+#project-count { 
+  color: var(--accent);
+  margin-left: 8px; 
+}
+
+.filter-buttons { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 7px; 
+}
+
+.filter-button { 
+  cursor: pointer; 
+  border: 1px solid var(--line); 
+  padding: 6px 11px; 
+  background: white; 
+  color: var(--navy); 
+  font-size: .68rem; 
+}
+
+.filter-button.active, .filter-button:hover { 
+  background: var(--navy); 
+  border-color: var(--navy); 
+  color: white; 
+}
+
+.projects-grid { 
+  display: grid; 
+  grid-template-columns: repeat(3, minmax(0, 1fr)); 
+  gap: 18px; 
+  align-items: stretch; 
+}
+
+.project-card { 
+  min-width: 0; 
+  background: white; 
+  border: 1px solid var(--line); 
+  display: flex; 
+  flex-direction: column; 
+}
+
+.project-image-wrap { 
+  height: 205px; 
+  background: #dfe4eb; 
+  overflow: hidden; 
+  position: relative; 
+}
+
+.project-image-wrap img {
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+  display: block; 
+  transition: transform .35s; 
+}
+
+.project-card:hover .project-image-wrap img { 
+  transform: scale(1.04); 
+}
+
+.image-fallback { 
+  position: absolute;
+  inset: 0; 
+  display: grid; 
+  place-content: center; 
+  text-align: center; 
+  padding: 18px; 
+  color: #7b8797; 
+  font: 600 1.2rem "Oswald", sans-serif; 
+  text-transform: uppercase; 
+  letter-spacing: .08em; 
+}
+
+.project-content { 
+  padding: 20px; 
+  display: flex; 
+  flex-direction: column; 
+  flex: 1; 
+}
+
+.project-number { 
+  color: var(--accent); 
+  font: 600 .9rem "Oswald", sans-serif; 
+}
+
+.project-category { 
+  color: var(--muted); 
+  font-size: .62rem; 
+  letter-spacing: .12em; 
+  font-weight: 700; 
+  margin: 10px 0 8px; 
+}
+
+.project-content h3 { 
+  font: 600 1.5rem "Oswald", sans-serif; 
+  text-transform: uppercase; 
+  margin: 0 0 10px; 
+}
+
+.project-content > p:not(.project-category) { 
+  color: var(--muted); 
+  font-size: .82rem; 
+  line-height: 1.65; 
+}
+
+.project-content .tech-list { 
+  margin-top: auto; 
+  padding-top: 10px; 
+}
+
+.project-link { 
+  margin-top: 18px;
+  text-decoration: none; 
+  color: var(--accent); 
+  font-size: .7rem; 
+  font-weight: 700; 
+  text-transform: uppercase; 
+  letter-spacing: .08em; 
+}
+
+.project-link:hover { 
+  text-decoration: underline; 
+}
+
+.education-section { 
+  background: white; 
+}
+.education-list { 
+  margin-top: 35px; 
+}
+
+.education-card { 
+  display: grid; 
+  grid-template-columns: 150px 1fr; 
+  gap: 30px; 
+  padding: 26px 0; 
+  border-top: 1px solid var(--line); 
+}
+
+.education-year { 
+  color: var(--accent); 
+  font: 600 1.2rem "Oswald", sans-serif; 
+}
+
+.education-card h3 { 
+  font: 600 1.55rem "Oswald", sans-serif; 
+  text-transform: uppercase;
+  margin: 0 0 5px; 
+}
+
+.education-card .degree { 
+  color: var(--muted); 
+  margin-bottom: 10px; 
+}
+.education-card p:last-child { 
+  margin-bottom: 0; 
+}
+
 .contact-section { background: #e9edf2; display: grid; grid-template-columns: 1.2fr .8fr; gap: 8%; align-items: center; }
 .contact-copy h2 { margin-bottom: 22px; }
 .contact-copy > p:not(.eyebrow) { max-width: 500px; color: var(--muted); }
